@@ -8,7 +8,7 @@ import com.qualcomm.robotcore.hardware.DcMotorSimple;
 import com.qualcomm.robotcore.hardware.PIDFCoefficients;
 
 @TeleOp
-public class PIDFTune extends OpMode {
+public class PIDFTunePractice extends OpMode {
     public DcMotorEx FlywheelMotor;
 
     public double highvelocity = 1500;
