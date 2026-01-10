@@ -2,6 +2,7 @@ package org.firstinspires.ftc.teamcode;
 
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
+import com.qualcomm.robotcore.hardware.HardwareMap;
 
 @Autonomous
 public class States extends OpMode {
@@ -13,18 +14,17 @@ public class States extends OpMode {
 
         WAIT_FOR_X,
 
-        FINISHED
+        FINISHED;
     }
 
     State state = State.WAIT_FOR_A;
 
 @Override
         public void init() { //method within opmode
-            Drive.init(hardwareMap);
             state = State.WAIT_FOR_A;
     }
 
-@Override
+    @Override
     public void loop() { //method within opmode
         telemetry.addData("current state", state);
         switch (state) {
