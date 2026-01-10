@@ -12,7 +12,7 @@ public class PIDFTunePractice extends OpMode {
     public DcMotorEx FlywheelMotor;
 
     public double highvelocity = 1500;
-    public double  lowvelocity = 900;
+    public double lowvelocity = 900;
 
     double currentTargetVelo = highvelocity;
 
